@@ -252,7 +252,7 @@ const DEL_MOTOR_EN_EL_SITEMAP: readonly ClaveDelMotor[] = [
   "mapa",
   "legalPrivacidad",
   "legalTerminos",
-  "intensivo",
+  "directorio",
 ];
 
 /**

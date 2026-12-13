@@ -80,10 +80,10 @@ export const PAGINAS_DEL_MOTOR = {
     ruta: { es: "/legal/terminos", en: "/en/legal/terms" },
     registro: { es: "legal-terminos", en: "legal-terms" },
   },
-  /** Intensivo Phoenix de diciembre de 2026: landing de venta con su propia acción de reserva. */
-  intensivo: {
-    ruta: { es: "/intensivo-ia", en: "/en/ai-intensive" },
-    registro: { es: "intensivo-ia", en: "ai-intensive" },
+  /** Tu Directorio de Agentes (diciembre de 2026): landing de venta con su propia acción de reserva. */
+  directorio: {
+    ruta: { es: "/directorio-de-agentes", en: "/en/agent-board" },
+    registro: { es: "directorio-de-agentes", en: "agent-board" },
   },
   acceder: { ruta: { es: "/acceder", en: "/en/sign-in" }, modulos: ["intranet"] },
   recuperar: { ruta: { es: "/recuperar", en: "/en/recover" }, modulos: ["intranet"] },

@@ -6,24 +6,25 @@ import { Markdown, MarkdownEnLinea } from "./Markdown";
 import { Reveal } from "./Reveal";
 
 /**
- * La landing del Intensivo Phoenix de diciembre de 2026 (`/intensivo-ia`,
- * `/en/ai-intensive`). Una página de venta con UNA acción: reservar.
+ * La landing de Tu Directorio de Agentes, diciembre de 2026
+ * (`/directorio-de-agentes`, `/en/agent-board`). Una página de venta con UNA
+ * acción: reservar.
  *
  * **EL TEXTO NO VIVE AQUÍ** (RF-16): cada bloque es la sección N del registro
- * `intensivo-ia` / `ai-intensive` de `content/pages`, pedida por POSICIÓN,
+ * `directorio-de-agentes` / `agent-board` de `content/pages`, pedida por POSICIÓN,
  * igual que la portada (`Propuesta.tsx`). Cambiar el enlace de pago es editar
  * el `.md`: el botón usa el primer enlace Markdown de su sección.
  *
- *   0. Hero · 1. Lo que cambia · 2. Lo que te llevas · 3. Ediciones A/B
- *   4. Día A · 5. Día B · 6. Para quién es · 7. Para quién no es
+ *   0. Hero · 1. Lo que cambia · 2. Los cinco consejeros · 3. Fechas
+ *   4. El día · 5. Los 15 días de soporte · 6. Para quién es · 7. Para quién no es
  *   8. La inversión · 9. Preguntas · 10. Quién lo dirige · 11. Cierre
  *
  * Componente de servidor: no añade JavaScript de cliente. Las preguntas usan
  * `<details>`, que abre y cierra sin script.
  */
-export function ProgramaIntensivo({ lang }: { lang: "es" | "en" }) {
+export function ProgramaDirectorio({ lang }: { lang: "es" | "en" }) {
   const M = PAGINAS_DEL_MOTOR;
-  const registro = loadCollection("page", lang).find((p) => p.slug === M.intensivo.registro[lang]);
+  const registro = loadCollection("page", lang).find((p) => p.slug === M.directorio.registro[lang]);
   const [hero, cambia, llevas, ediciones, diaA, diaB, paraQuien, paraQuienNo, inversion, faq, quien, cierre] =
     secciones(registro?.body ?? "");
 
@@ -32,9 +33,9 @@ export function ProgramaIntensivo({ lang }: { lang: "es" | "en" }) {
   return (
     <div style={contenedor}>
       {/* 0 · Hero */}
-      <section aria-labelledby="intensivo" style={heroEstilo}>
+      <section aria-labelledby="directorio" style={heroEstilo}>
         <p style={eyebrow}>{antetitulo}</p>
-        <h1 id="intensivo" className="slg-display" style={display}>
+        <h1 id="directorio" className="slg-display" style={display}>
           {titular}
         </h1>
         <p style={lead}>{apoyo}</p>
@@ -53,7 +54,7 @@ export function ProgramaIntensivo({ lang }: { lang: "es" | "en" }) {
         </Reveal>
       ) : null}
 
-      {/* 2 · Lo que te llevas */}
+      {/* 2 · Los cinco consejeros */}
       {llevas ? (
         <Reveal>
           <section aria-labelledby="llevas" style={seccion}>
@@ -66,7 +67,7 @@ export function ProgramaIntensivo({ lang }: { lang: "es" | "en" }) {
         </Reveal>
       ) : null}
 
-      {/* 3 · Ediciones A/B */}
+      {/* 3 · Fechas */}
       {ediciones ? (
         <Reveal>
           <section aria-labelledby="ediciones" style={{ ...seccion, ...banda }}>
@@ -80,7 +81,7 @@ export function ProgramaIntensivo({ lang }: { lang: "es" | "en" }) {
         </Reveal>
       ) : null}
 
-      {/* 4 y 5 · Los dos días */}
+      {/* 4 y 5 · El día y los 15 días de soporte */}
       {[diaA, diaB].map((dia, n) =>
         dia ? (
           <Reveal key={dia.titulo}>
