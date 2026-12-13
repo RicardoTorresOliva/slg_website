@@ -19,7 +19,7 @@ Un día completo, de 9:00 a 17:00, para dueños de empresa, gerentes y directivo
 
 [Reservar mi lugar](https://checkout.izipay.pe/link/2b4a66qrynus2i)
 
-Siete fechas, del martes 15 al lunes 21 de diciembre. Eliges una.
+Es un solo día. Eliges una de las siete fechas, del martes 15 al lunes 21 de diciembre.
 
 ## Lo que cambia desde el día siguiente
 
@@ -71,7 +71,7 @@ Investigación a fondo sobre cualquier tema: mercados, competidores, regulación
 
 ## Siete fechas. Eliges una.
 
-El programa es el mismo en las siete fechas: un solo día completo, en vivo y en línea, de 9:00 a 17:00, hora de Lima.
+Es un solo Full Day: asistes solo a la fecha que eliges. El programa es el mismo en las siete fechas: un día completo, en vivo y en línea, de 9:00 a 17:00, hora de Lima.
 
 | Fecha | Horario (Lima) |
 | --- | --- |
@@ -157,6 +157,8 @@ Un día completo en vivo y 15 días de soporte. Solo para las siete fechas de di
 
 Pagas S/ 1,220 en línea con Izipay: tarjeta de crédito o débito, Yape o Plin. Al pagar eliges tu fecha.
 
+**Equipos: tres lugares por el precio de dos.** Si se inscriben tres del mismo equipo, el tercer lugar va por cuenta de SLG. Para reservar en equipo, [escríbenos](/contacto) y te enviamos el pago o la factura a nombre de la empresa.
+
 El Programa Phoenix PEEx, el más completo del corpus Phoenix, se invierte en USD 5,000. Este día trae su núcleo práctico a tu propia empresa.
 
 **Garantía de Directorio operando.** Si asististe todo el día, trajiste tu información y al cierre tus cinco consejeros no funcionan sobre ella, te devolvemos el 100 %.
@@ -197,6 +199,14 @@ En vivo y en línea. Se construye sobre tu información, con acompañamiento, y 
 
 Trabajas en tu propia cuenta de Claude. Al inicio defines qué información no entra nunca, y puedes usar datos anonimizados.
 
+### ¿Tengo que asistir los siete días?
+
+No. Es un solo día. Las siete fechas son opciones: eliges una y asistes ese día, de 9:00 a 17:00.
+
+### ¿Hay precio para equipos?
+
+Sí. Si se inscriben tres del mismo equipo, el tercer lugar va por cuenta de SLG. Escríbenos y te enviamos el pago o la factura a nombre de la empresa.
+
 ### ¿Puede pagar mi empresa?
 
 Sí. Si necesitas comprobante a nombre de la empresa o pagar por transferencia, escríbenos antes de reservar.
@@ -207,9 +217,11 @@ El método es el mismo para cualquier herramienta. Las prácticas se hacen en Cl
 
 ## Quién lo dirige
 
-**Ricardo Torres Oliva**, fundador y CEO de SLG Agency. Dirige el corpus Phoenix —PEEx para directorios, TEAx para la alta gerencia y RETx para investigadores— y los proyectos de implementación de IA de SLG en Latinoamérica.
+**Instructor: Ricardo Torres Oliva**, fundador y CEO de SLG Agency. Dirige el corpus Phoenix —PEEx para directorios, TEAx para la alta gerencia y RETx para investigadores— y los proyectos de implementación de IA de SLG en Latinoamérica.
 
 MBA por la Universitat Autònoma de Barcelona y doctorando en Cultura y Humanidades en la Universidad de Piura. Mentor en American Corporate Partners y en Select Global Women in Tech.
+
+LinkedIn: [linkedin.com/in/ricardotorresoliva](https://www.linkedin.com/in/ricardotorresoliva/es)
 
 ## Un día. Cinco consejeros. En enero ya no decides solo.
 
