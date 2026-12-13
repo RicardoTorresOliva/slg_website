@@ -558,5 +558,7 @@
   "nav.backTo": "← Volver a",
   "nav.backAria": "Volver al nivel anterior",
   "home.aboutUs": "Saber quiénes somos",
-  "home.readArticles": "Ver los artículos"
+  "home.readArticles": "Ver los artículos",
+  "home.announcement": "Tu Directorio de Agentes: un día virtual para dirigir con cinco consejeros de IA. Del 15 al 21 de diciembre.",
+  "home.announcementCta": "Ver fechas y reservar →"
 }

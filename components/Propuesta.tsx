@@ -57,6 +57,14 @@ export function Propuesta({ lang }: { lang: "es" | "en" }) {
 
   return (
     <div style={contenedor}>
+      {/* 0 · Aviso del Directorio de Agentes: un enlace de texto, no compite con la acción primaria. */}
+      <p style={aviso}>
+        <span>{t["home.announcement"]}</span>{" "}
+        <Link href={M.directorio.ruta[lang]} style={avisoEnlace}>
+          {t["home.announcementCta"]}
+        </Link>
+      </p>
+
       {/* 1 · Hero. Una idea, fija, sin rotación ni foto (P1, RNF-44). */}
       <section aria-labelledby="propuesta" style={heroEstilo}>
         <p style={eyebrow}>{antetitulo}</p>
@@ -455,6 +463,25 @@ const contenedor: React.CSSProperties = {
   maxWidth: "var(--slg-contenedor)",
   margin: "0 auto",
   padding: "0 var(--slg-gutter)",
+};
+
+const aviso: React.CSSProperties = {
+  margin: "var(--slg-space-5) 0 0",
+  padding: "var(--slg-space-3) var(--slg-space-4)",
+  borderRadius: "var(--slg-radius-md)",
+  background: "var(--slg-surface-sunken)",
+  borderLeft: "3px solid var(--slg-blue-primary)",
+  fontSize: "0.9375rem",
+  lineHeight: 1.5,
+  color: "var(--slg-ink)",
+};
+
+const avisoEnlace: React.CSSProperties = {
+  color: "var(--slg-link)",
+  fontWeight: 600,
+  textDecoration: "underline",
+  textUnderlineOffset: "0.18em",
+  whiteSpace: "nowrap",
 };
 
 const heroEstilo: React.CSSProperties = { padding: "var(--slg-hero-pad) 0 var(--slg-space-7)" };
