@@ -130,6 +130,11 @@ export function MapaDelSitio({ slug, lang }: { slug: string; lang: "es" | "en" }
 
   return (
     <div className="slg-mapa" lang={lang}>
+      {/* Aviso del Directorio de Agentes: un enlace de texto sobre el hero, no compite con el mapa. */}
+      <p className="slg-mapa-aviso">
+        <span>{t["home.announcement"]}</span>{" "}
+        <Link href={M.directorio.ruta[lang]}>{t["home.announcementCta"]}</Link>
+      </p>
       <Quienes cuerpo={esta?.body ?? ""} />
 
       <nav aria-label={t["mapa.aria"]} className="slg-mapa-arbol">
