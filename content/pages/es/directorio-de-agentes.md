@@ -17,7 +17,7 @@ Tu Directorio de Agentes: cinco consejeros de IA trabajando para ti desde el dí
 
 Un día completo, de 9:00 a 17:00, para dueños de empresa, gerentes y directivos. Con tu propia información construyes un Directorio de cinco consejeros: Financiero-Tributario, Ventas, Marketing, tu Asistente Personal y un Investigador. Después te acompañamos 15 días para que tu Directorio quede operando.
 
-[Reservar mi lugar](/contacto)
+[Reservar mi lugar](https://checkout.izipay.pe/link/2b4a66qrynus2i)
 
 Siete fechas, del martes 15 al lunes 21 de diciembre. Eliges una.
 
@@ -155,6 +155,8 @@ USD 350 | por persona
 
 Un día completo en vivo y 15 días de soporte. Solo para las siete fechas de diciembre.
 
+Pagas S/ 1,220 en línea con Izipay: tarjeta de crédito o débito, Yape o Plin. Al pagar eliges tu fecha.
+
 El Programa Phoenix PEEx, el más completo del corpus Phoenix, se invierte en USD 5,000. Este día trae su núcleo práctico a tu propia empresa.
 
 **Garantía de Directorio operando.** Si asististe todo el día, trajiste tu información y al cierre tus cinco consejeros no funcionan sobre ella, te devolvemos el 100 %.
@@ -163,7 +165,7 @@ El Programa Phoenix PEEx, el más completo del corpus Phoenix, se invierte en US
 
 **Requisito.** Una laptop, un plan de pago de Claude (Pro o superior) y tu correo y agenda de Google o Microsoft. Si aún no tienes el plan, te indicamos cómo activarlo antes de tu fecha.
 
-[Reservar mi lugar](/contacto)
+[Reservar mi lugar](https://checkout.izipay.pe/link/2b4a66qrynus2i)
 
 ## Preguntas frecuentes
 
@@ -213,4 +215,4 @@ MBA por la Universitat Autònoma de Barcelona y doctorando en Cultura y Humanida
 
 Siete fechas, del 15 al 21 de diciembre. Elige la tuya.
 
-[Reservar mi lugar](/contacto)
+[Reservar mi lugar](https://checkout.izipay.pe/link/2b4a66qrynus2i)

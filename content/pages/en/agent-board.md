@@ -17,7 +17,7 @@ Your Agent Board: five AI advisors working for you from the next day.
 
 One full day, 9:00 to 17:00, for business owners, managers and executives. Using your own information you build a board of five advisors: Finance and Tax, Sales, Marketing, your Personal Assistant and a Researcher. Then we stay with you for 15 days so your board keeps running.
 
-[Book my seat](/en/contact)
+[Book my seat](https://checkout.izipay.pe/link/2b4a66qrynus2i)
 
 Seven dates, from Tuesday December 15 to Monday December 21. You pick one.
 
@@ -155,6 +155,8 @@ USD 350 | per person
 
 One full live day and 15 days of support. Only for the seven December dates.
 
+You pay S/ 1,220 online with Izipay: credit or debit card, Yape or Plin. You choose your date at checkout.
+
 The Phoenix PEEx Program, the most complete in the Phoenix corpus, is an investment of USD 5,000. This day brings its practical core to your own company.
 
 **Running-board guarantee.** If you attended the whole day, brought your information and at the close your five advisors do not run on it, we refund 100 %.
@@ -163,7 +165,7 @@ The Phoenix PEEx Program, the most complete in the Phoenix corpus, is an investm
 
 **Requirement.** A laptop, a paid Claude plan (Pro or higher) and your Google or Microsoft email and calendar. If you do not have the plan yet, we tell you how to activate it before your date.
 
-[Book my seat](/en/contact)
+[Book my seat](https://checkout.izipay.pe/link/2b4a66qrynus2i)
 
 ## Frequently asked questions
 
@@ -213,4 +215,4 @@ MBA from the Universitat Autònoma de Barcelona and PhD candidate in Culture and
 
 Seven dates, December 15 to 21. Pick yours.
 
-[Book my seat](/en/contact)
+[Book my seat](https://checkout.izipay.pe/link/2b4a66qrynus2i)
