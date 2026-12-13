@@ -157,7 +157,7 @@ One full live day and 15 days of support. Only for the seven December dates.
 
 You pay S/ 1,220 online with Izipay: credit or debit card, Yape or Plin. You choose your date at checkout.
 
-**Teams: three seats for the price of two.** If three people from the same team sign up, the third seat is on SLG. To book as a team, [write to us](/en/contact) and we send you the payment link or an invoice to your company.
+**Teams: three seats for the price of two.** If three people from the same team sign up, the third seat is on SLG. To book as a team, write to us on [WhatsApp +1 786 561 4410](https://wa.me/17865614410?text=Hi%20Ricardo%2C%20I%20would%20like%20information%20about%20Your%20Agent%20Board) and we send you the payment link or an invoice to your company.
 
 The Phoenix PEEx Program, the most complete in the Phoenix corpus, is an investment of USD 5,000. This day brings its practical core to your own company.
 
@@ -205,11 +205,11 @@ No. It is a single day. The seven dates are options: you pick one and attend tha
 
 ### Is there a team price?
 
-Yes. If three people from the same team sign up, the third seat is on SLG. Write to us and we send you the payment link or an invoice to your company.
+Yes. If three people from the same team sign up, the third seat is on SLG. Write to us on [WhatsApp +1 786 561 4410](https://wa.me/17865614410?text=Hi%20Ricardo%2C%20I%20would%20like%20information%20about%20Your%20Agent%20Board) and we send you the payment link or an invoice to your company.
 
 ### Can my company pay?
 
-Yes. If you need an invoice in the company's name or want to pay by bank transfer, write to us before booking.
+Yes. If you need an invoice in the company's name or want to pay by bank transfer, write to us on [WhatsApp +1 786 561 4410](https://wa.me/17865614410?text=Hi%20Ricardo%2C%20I%20would%20like%20information%20about%20Your%20Agent%20Board) before booking.
 
 ### I use ChatGPT or Copilot. Is this useful to me?
 
@@ -225,6 +225,6 @@ LinkedIn: [linkedin.com/in/ricardotorresoliva](https://www.linkedin.com/in/ricar
 
 ## One day. Five advisors. In January you no longer decide alone.
 
-Seven dates, December 15 to 21. Pick yours.
+Seven dates, December 15 to 21. Pick yours. Questions? [WhatsApp +1 786 561 4410](https://wa.me/17865614410?text=Hi%20Ricardo%2C%20I%20would%20like%20information%20about%20Your%20Agent%20Board)
 
 [Book my seat](https://checkout.izipay.pe/link/2b4a66qrynus2i)
