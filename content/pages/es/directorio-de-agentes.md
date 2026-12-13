@@ -157,7 +157,7 @@ Un día completo en vivo y 15 días de soporte. Solo para las siete fechas de di
 
 Pagas S/ 1,220 en línea con Izipay: tarjeta de crédito o débito, Yape o Plin. Al pagar eliges tu fecha.
 
-**Equipos: tres lugares por el precio de dos.** Si se inscriben tres del mismo equipo, el tercer lugar va por cuenta de SLG. Para reservar en equipo, [escríbenos](/contacto) y te enviamos el pago o la factura a nombre de la empresa.
+**Equipos: tres lugares por el precio de dos.** Si se inscriben tres del mismo equipo, el tercer lugar va por cuenta de SLG. Para reservar en equipo, escríbenos por [WhatsApp +1 786 561 4410](https://wa.me/17865614410?text=Hola%20Ricardo%2C%20quiero%20informaci%C3%B3n%20sobre%20Tu%20Directorio%20de%20Agentes) y te enviamos el pago o la factura a nombre de la empresa.
 
 El Programa Phoenix PEEx, el más completo del corpus Phoenix, se invierte en USD 5,000. Este día trae su núcleo práctico a tu propia empresa.
 
@@ -205,11 +205,11 @@ No. Es un solo día. Las siete fechas son opciones: eliges una y asistes ese dí
 
 ### ¿Hay precio para equipos?
 
-Sí. Si se inscriben tres del mismo equipo, el tercer lugar va por cuenta de SLG. Escríbenos y te enviamos el pago o la factura a nombre de la empresa.
+Sí. Si se inscriben tres del mismo equipo, el tercer lugar va por cuenta de SLG. Escríbenos por [WhatsApp +1 786 561 4410](https://wa.me/17865614410?text=Hola%20Ricardo%2C%20quiero%20informaci%C3%B3n%20sobre%20Tu%20Directorio%20de%20Agentes) y te enviamos el pago o la factura a nombre de la empresa.
 
 ### ¿Puede pagar mi empresa?
 
-Sí. Si necesitas comprobante a nombre de la empresa o pagar por transferencia, escríbenos antes de reservar.
+Sí. Si necesitas comprobante a nombre de la empresa o pagar por transferencia, escríbenos por [WhatsApp +1 786 561 4410](https://wa.me/17865614410?text=Hola%20Ricardo%2C%20quiero%20informaci%C3%B3n%20sobre%20Tu%20Directorio%20de%20Agentes) antes de reservar.
 
 ### Uso ChatGPT o Copilot. ¿Me sirve?
 
@@ -225,6 +225,6 @@ LinkedIn: [linkedin.com/in/ricardotorresoliva](https://www.linkedin.com/in/ricar
 
 ## Un día. Cinco consejeros. En enero ya no decides solo.
 
-Siete fechas, del 15 al 21 de diciembre. Elige la tuya.
+Siete fechas, del 15 al 21 de diciembre. Elige la tuya. ¿Dudas? [WhatsApp +1 786 561 4410](https://wa.me/17865614410?text=Hola%20Ricardo%2C%20quiero%20informaci%C3%B3n%20sobre%20Tu%20Directorio%20de%20Agentes)
 
 [Reservar mi lugar](https://checkout.izipay.pe/link/2b4a66qrynus2i)
