@@ -83,6 +83,25 @@
 
 /* ── Quiénes somos: la postura, arriba, como pieza propia en azul profundo ─ */
 
+.slg-mapa-aviso {
+  margin: 1rem 0 0;
+  padding: 0.75rem 1rem;
+  border-radius: var(--slg-radius-md);
+  background: var(--slg-surface-sunken);
+  border-left: 3px solid var(--slg-blue-primary);
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  color: var(--slg-ink);
+}
+
+.slg-mapa .slg-mapa-aviso a {
+  color: var(--slg-link);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+  white-space: nowrap;
+}
+
 .slg-mapa-hero {
   margin-top: 1rem;
   padding: clamp(2rem, 6vw, 4rem);
