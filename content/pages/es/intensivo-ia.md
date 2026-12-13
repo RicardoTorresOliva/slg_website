@@ -80,7 +80,7 @@ Los tres Días A son idénticos entre sí, y los tres Días B también. Eliges u
 
 La única regla: tu Día A va antes que tu Día B, porque el B trabaja sobre lo que construyes en el A. Por ejemplo, Día A el jueves 17 y Día B el martes 22.
 
-En vivo y en línea, de 9:00 a 13:00, hora de Lima. Cupo limitado por día, para que cada participante construya con acompañamiento.
+En vivo y en línea, hora de Lima: la edición 1 (jueves 17 y viernes 18) es de 14:00 a 18:00; las ediciones 2 y 3 son de 9:00 a 13:00. Cupo limitado por día, para que cada participante construya con acompañamiento.
 
 ## Día A · Del chat al sistema
 

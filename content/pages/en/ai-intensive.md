@@ -80,7 +80,7 @@ The three Day A sessions are identical, and so are the three Day B sessions. Pic
 
 The only rule: your Day A comes before your Day B, because Day B builds on what you make in Day A. For example, Day A on Thursday 17 and Day B on Tuesday 22.
 
-Live and online, 9:00 to 13:00 Lima time. Limited seats per day, so every participant builds with guidance.
+Live and online, Lima time: edition 1 (Thursday 17 and Friday 18) runs 14:00 to 18:00; editions 2 and 3 run 9:00 to 13:00. Limited seats per day, so every participant builds with guidance.
 
 ## Day A · From chat to system
 
