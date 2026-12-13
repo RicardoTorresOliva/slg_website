@@ -19,7 +19,7 @@ One full day, 9:00 to 17:00, for business owners, managers and executives. Using
 
 [Book my seat](https://checkout.izipay.pe/link/2b4a66qrynus2i)
 
-Seven dates, from Tuesday December 15 to Monday December 21. You pick one.
+It is a single day. You pick one of seven dates, from Tuesday December 15 to Monday December 21.
 
 ## What changes from the next day
 
@@ -71,7 +71,7 @@ In-depth research on any topic: markets, competitors, regulation, suppliers. Wit
 
 ## Seven dates. You pick one.
 
-The program is the same on all seven dates: one full day, live and online, 9:00 to 17:00 Lima time.
+It is a single Full Day: you attend only the date you pick. The program is the same on all seven dates: one full day, live and online, 9:00 to 17:00 Lima time.
 
 | Date | Hours (Lima) |
 | --- | --- |
@@ -157,6 +157,8 @@ One full live day and 15 days of support. Only for the seven December dates.
 
 You pay S/ 1,220 online with Izipay: credit or debit card, Yape or Plin. You choose your date at checkout.
 
+**Teams: three seats for the price of two.** If three people from the same team sign up, the third seat is on SLG. To book as a team, [write to us](/en/contact) and we send you the payment link or an invoice to your company.
+
 The Phoenix PEEx Program, the most complete in the Phoenix corpus, is an investment of USD 5,000. This day brings its practical core to your own company.
 
 **Running-board guarantee.** If you attended the whole day, brought your information and at the close your five advisors do not run on it, we refund 100 %.
@@ -197,6 +199,14 @@ Live and online. It is built on your information, with guidance, and that cannot
 
 You work in your own Claude account. At the start you define which information never goes in, and you can use anonymized data.
 
+### Do I have to attend all seven days?
+
+No. It is a single day. The seven dates are options: you pick one and attend that day, 9:00 to 17:00.
+
+### Is there a team price?
+
+Yes. If three people from the same team sign up, the third seat is on SLG. Write to us and we send you the payment link or an invoice to your company.
+
 ### Can my company pay?
 
 Yes. If you need an invoice in the company's name or want to pay by bank transfer, write to us before booking.
@@ -207,9 +217,11 @@ The method is the same for any tool. The practice is done in Claude because toda
 
 ## Who leads it
 
-**Ricardo Torres Oliva**, founder and CEO of SLG Agency. He leads the Phoenix corpus —PEEx for boards, TEAx for senior management and RETx for researchers— and SLG's AI implementation projects in Latin America.
+**Instructor: Ricardo Torres Oliva**, founder and CEO of SLG Agency. He leads the Phoenix corpus —PEEx for boards, TEAx for senior management and RETx for researchers— and SLG's AI implementation projects in Latin America.
 
 MBA from the Universitat Autònoma de Barcelona and PhD candidate in Culture and Humanities at the Universidad de Piura. Mentor at American Corporate Partners and at Select Global Women in Tech.
+
+LinkedIn: [linkedin.com/in/ricardotorresoliva](https://www.linkedin.com/in/ricardotorresoliva/)
 
 ## One day. Five advisors. In January you no longer decide alone.
 
