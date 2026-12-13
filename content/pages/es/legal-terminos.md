@@ -29,8 +29,6 @@ copy: temporal
 
 **Cambio de fecha.** Puedes pasarte a otra fecha disponible hasta el 21 de diciembre, sujeto a cupo, avisándonos antes del inicio de tu sesión.
 
-**Devoluciones.** [POR DEFINIR]
-
 **Garantía de Directorio operando.** Si asististe todo el día, trajiste tu información y al cierre tus cinco consejeros no funcionan sobre ella, te devolvemos el 100 % de lo pagado.
 
 **Lo que necesitas.** Una laptop, un plan de pago de Claude (Pro o superior), contratado por ti con Anthropic, y tu correo y agenda de Google o Microsoft. El costo de ese plan no está incluido.
