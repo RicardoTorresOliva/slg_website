@@ -43,3 +43,6 @@ supabase/.temp/
 # repositorio es público (D-164).
 .claude/launch.json
 .claude/settings.local.json
+
+# Video de la landing: lo baja el build (scripts/sitio/bajar-video.mjs)
+/public/video/
