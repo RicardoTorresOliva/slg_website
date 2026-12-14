@@ -221,7 +221,7 @@ El método es el mismo para cualquier herramienta. Las prácticas se hacen en Cl
 
 MBA por la Universitat Autònoma de Barcelona y doctorando en Cultura y Humanidades en la Universidad de Piura. Mentor en American Corporate Partners y en Select Global Women in Tech.
 
-LinkedIn: [linkedin.com/in/ricardotorresoliva](https://www.linkedin.com/in/ricardotorresoliva/es)
+LinkedIn: [linkedin.com/in/ricardotorresoliva](https://www.linkedin.com/in/ricardotorresoliva/)
 
 ## Un día. Cinco consejeros. En enero ya no decides solo.
 
