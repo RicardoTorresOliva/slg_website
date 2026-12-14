@@ -1,3 +1,6 @@
+import fs from "node:fs";
+import path from "node:path";
+
 import { loadCollection } from "@/lib/content/loader";
 import { secciones } from "@/lib/content/secciones";
 import { PAGINAS_DEL_MOTOR } from "@/lib/sitio/motor";
@@ -41,6 +44,23 @@ export function ProgramaDirectorio({ lang }: { lang: "es" | "en" }) {
         <p style={lead}>{apoyo}</p>
         <Accion linea={ctaHero} nota={notaCta} />
       </section>
+
+      {/* Video de Ricardo (80 s). Archivo propio, sin terceros; `#video` es el
+          ancla que enlazan los correos. Sin texto propio: el nombre accesible es
+          el titular del hero (RF-16). */}
+      {HAY_VIDEO ? (
+        <section id="video" aria-label={titular} style={videoSeccion}>
+          <video
+            controls
+            playsInline
+            preload="metadata"
+            poster="/video/directorio-80s.jpg"
+            style={videoEstilo}
+          >
+            <source src="/video/directorio-80s.mp4" type="video/mp4" />
+          </video>
+        </section>
+      ) : null}
 
       {/* 1 · Lo que cambia: antes y después */}
       {cambia ? (
@@ -360,6 +380,23 @@ const contenedor: React.CSSProperties = {
 };
 
 const heroEstilo: React.CSSProperties = { padding: "var(--slg-hero-pad) 0 var(--slg-space-7)" };
+
+/** El build baja el video (scripts/sitio/bajar-video.mjs); si no llegó, no hay sección. */
+const HAY_VIDEO = fs.existsSync(path.join(process.cwd(), "public", "video", "directorio-80s.mp4"));
+
+const videoSeccion: React.CSSProperties = {
+  padding: "0 0 var(--slg-space-7)",
+  scrollMarginTop: "var(--slg-space-7)",
+};
+
+const videoEstilo: React.CSSProperties = {
+  display: "block",
+  width: "100%",
+  maxWidth: "min(26rem, 100%)",
+  aspectRatio: "9 / 16",
+  borderRadius: "var(--slg-radius-lg)",
+  background: "var(--slg-blue-deep)",
+};
 
 const eyebrow: React.CSSProperties = {
   margin: "0 0 var(--slg-space-4)",
